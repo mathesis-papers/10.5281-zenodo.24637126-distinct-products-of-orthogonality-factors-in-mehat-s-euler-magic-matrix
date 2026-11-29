@@ -1,0 +1,228 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Distinct products of orthogonality factors in Mehat's Euler magic matrix problems},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Bounded integer orthogonality factors in arbitrary orders; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Distinct products of orthogonality factors\\ in Mehat's Euler magic matrix problems}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{28 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Mehat's Problem~9.2 (arXiv:2609.05530v1, \S9): for every positive
+integer $k$ there are $k$ integer orthogonality factors of order three whose
+$9^k$ indexed products of entry squares are distinct. A quaternion family
+gives an explicit search bound. More generally, given any finite set of
+distinct positive real weights, a bounded integer orthogonality factor of
+any order $n\ge3$ extends the weights without collisions. Order two is
+impossible. In order three, Mehat's tensor reindexing yields proper Euler
+magic matrices of order $3^k$ for every $k\ge2$, answering Problem~9.1.
+\end{abstract}
+
+\section{The distinct-products question}
+An integer matrix $A$ is an \emph{orthogonality factor} with constant
+$\gamma\ne0$ if $AA^{\mathsf T}=\gamma I$. Let $E=\{1,2,3\}^{2}$ index the
+entries of an order-three factor, and write $A_e$ for the entry at $e\in E$.
+Mehat \cite[\S\S7, 9]{mehat} gives finite examples of distinct indexed
+products through length seven and discusses the difficulty of separating
+the possible products by scale. Rather than requiring a large ratio between
+any two entry squares of a single factor, we avoid the individual ratios
+that would collide with products already constructed.
+Kominers \cite[\S5]{kominers} discusses Cayley rationality and the coincidence
+locus for the Euler conditions. For orthogonality factors alone, signed
+permutations separate matrix positions, and a finite grid gives a height bound.
+
+\section{A bounded extension}
+\begin{theorem}\label{thm:main}
+There is an explicit family $R(t)\in\mathbb Z^{3\times3}$ for integers
+$t\ge2$, with all entries nonzero and
+$R(t)R(t)^{\mathsf T}=(1+t^2+t^4+t^8)^2I_3$, with the following property.
+For every nonempty finite set $P$ of $m$ positive integers, some integer
+$2\le t\le 2+288m^2$ makes the map
+\[
+ P\times E\longrightarrow\mathbb Z_{>0},\qquad
+ (p,e)\longmapsto pR_e(t)^2
+\]
+injective. In particular, there is a sequence of such factors with parameters
+$2\le t_i\le 2+288\,81^{i-1}$ for $i\ge1$ in which the first $k$ factors
+have pairwise distinct indexed products for every $k\ge1$.
+\end{theorem}
+
+\begin{proof}
+Use the quaternion matrix in \cite[Lemma~2.4, equation~(4)]{mehat} with
+$(w,x,y,z)=(1,t,t^2,t^4)$. Its entries are
+\[
+ R(t)=\begin{pmatrix}
+  1+t^2-t^4-t^8 & 2(t^3-t^4) & 2(t^5+t^2)\\
+  2(t^3+t^4) & 1-t^2+t^4-t^8 & 2(t^6-t)\\
+  2(t^5-t^2) & 2(t^6+t) & 1-t^2-t^4+t^8
+ \end{pmatrix}.
+\]
+The identity in that lemma gives the stated orthogonality constant. For
+$t\ge2$ the diagonal signs are $-, -, +$, since
+$t^8>1+t^2+t^4$. The upper entry in position $(1,2)$ is negative,
+and the other five off-diagonal entries are positive. Thus each absolute
+entry $|R_e(t)|$ agrees on this interval with a strictly positive polynomial
+$g_e(t)$ obtained by fixing its sign.
+
+No two $g_e$ are proportional over $\mathbb R$. The three diagonal
+polynomials have degree eight and leading coefficient one; the first two
+have different coefficients of $t^4$, and the third has a different constant
+coefficient from both. Off the diagonal the degrees are four, five and six,
+each occurring twice. Each pair of the same degree has leading coefficient
+two and opposite signs on its lower-degree term.
+
+If $e$ is the same in two choices, positivity of $g_e(t)$ ensures that
+different $p$ cannot give equal values. For each unordered pair of distinct
+positions $e,d$, fix an ordering. For any $p,q\in P$, a collision between
+$(p,e)$ and $(q,d)$ occurs exactly when
+\[
+ \sqrt p\,g_e(t)-\sqrt q\,g_d(t)=0.
+\]
+The polynomial on the left is nonzero by nonproportionality and has degree
+at most eight, so it has at most eight real roots. There are
+$\binom92m^2$ such equations; at most $288m^2$ integers can be excluded.
+The stated interval contains one more integer than that. To find a valid
+$t$, test distinctness of the integer products directly; no numerical
+square roots are needed.
+
+Start with $P_0=\{1\}$, the empty product. At step $i$ take the least
+admissible $t_i$ in the interval for $P_{i-1}$ and put
+$P_i=\{pR_e(t_i)^2:p\in P_{i-1},\ e\in E\}$. Injectivity at each extension
+preserves distinctness of indexed choices, so $|P_i|=9^i$ by induction.
+Substituting $m=9^{i-1}$ gives the bound on $t_i$.
+\end{proof}
+
+\begin{corollary}\label{cor:euler}
+For each $k\ge2$ there is an integer matrix $M$ of order $n=3^k$ with
+$MM^{\mathsf T}=\gamma I_n$ for some $\gamma>0$, both diagonal square sums
+equal to $\gamma$, and all $n^2$ entry squares distinct.
+\end{corollary}
+
+\begin{proof}
+Use the first $k$ factors of Theorem~\ref{thm:main} in Mehat's reindexed
+Kronecker product. Partition the factors into blocks of length two if $k$
+is even, and one block of length three followed by blocks of length two
+if $k$ is odd. The reindexings in \cite[Corollary~3.11]{mehat} make each
+block an Euler magic matrix with constant the product of its factor
+constants. Their Kronecker product is Euler magic by
+\cite[Lemma~3.13 and Theorem~5.3]{mehat}, with constant
+$\gamma=\prod_{i=1}^k(1+t_i^2+t_i^4+t_i^8)^2$. Reindexing permutes the
+entries of each block, so the final entry squares are exactly the indexed
+products in Theorem~\ref{thm:main}, with their multiplicities
+\cite[Proposition~6.1]{mehat}. They are pairwise distinct.
+\end{proof}
+
+The corollary gives the orders in Problem~9.1; it does not address the
+other odd orders in Problem~9.3.
+
+\section{The extension in other orders}
+\begin{theorem}\label{thm:cayley}
+Let $P$ be a nonempty set of $m$ positive real numbers. For every $n\ge3$
+there is an integer matrix $A$ of order $n$ with no zero entries and
+$AA^{\mathsf T}=\delta^2 I_n$ for a positive integer $\delta$, for which
+$(p,i,j)\mapsto p A_{ij}^{2}$ on $P\times\{1,\ldots,n\}^2$ is injective.
+Writing
+\[
+ B=2n^2+4\binom{n^2}{2}m^2,
+\]
+one can take $|A_{ij}|\le\delta\le (1+(n-1)B^2)^{n/2}$.
+Order one works with $A=(1)$; order two never works.
+\end{theorem}
+
+\begin{proof}
+Take a real skew-symmetric matrix $S$ whose entries above the diagonal
+are independent variables. Put $\delta=\det(I+S)$ and
+\[
+ Q=(I-S)(I+S)^{-1},\qquad A=2\operatorname{adj}(I+S)-\delta I=\delta Q.
+\]
+The matrix $I+S$ is invertible: $(I+S)v=0$ for a real vector $v$ would
+give $\|v\|^2=0$ after multiplication by $v^{\mathsf T}$. Its determinant
+is positive by continuity along $uS$, $0\le u\le1$. As $I+S$ and $I-S$
+commute and are transposes, $Q$ is orthogonal with determinant one.
+Conversely, if $Q\in SO(n)$ has no eigenvalue $-1$, then
+$S=(I-Q)(I+Q)^{-1}$ is skew-symmetric (transpose and use
+$Q^{\mathsf T}=Q^{-1}$), and gives $Q$ by the displayed formula. These
+$Q$ are dense in $SO(n)$: in the real orthogonal block form, pair the
+$-1$ eigenvalues (there are an even number), and replace each resulting
+rotation block of angle $\pi$ by one with angle tending to $\pi$.
+
+For any two different positions $e=(i,j)$ and $d=(r,s)$, there is a signed
+permutation in $SO(n)$ with $|Q_e|=1$ and $Q_d=0$. Choose a permutation
+sending column $j$ to row $i$ but not column $s$ to row $r$.
+If $s=j$ or $r=i$, the latter is automatic. Otherwise there are at least
+two rows left for column $s$, and one is not $r$. Complete the permutation
+and change one column sign if its determinant is $-1$. In particular,
+every position is nonzero on some matrix. By density and continuity,
+$A_e$ is a nonzero polynomial for every $e$, and for any $p,q\in P$ and
+distinct positions $e,d$, the polynomial $p A_e^2-q A_d^2$ is nonzero:
+the expression $pQ_e^2-qQ_d^2$ is nonzero at the corresponding signed
+permutation and hence also at some Cayley matrix.
+
+Take the product of the $n^2$ entry polynomials and all collision
+polynomials, using one ordering of each unordered pair $\{e,d\}$ and all
+$(p,q)\in P^2$. This product is nonzero over $\mathbb R$. Each variable
+occurs in at most two positions of $I+S$, so each determinant or cofactor
+has degree at most two in that variable. The product therefore has
+degree at most $B$ in each variable. It cannot vanish everywhere on the
+grid $\{0,\ldots,B\}^{n(n-1)/2}$: induct on the number of variables, viewing
+the polynomial as univariate in the last variable. If it vanishes on the
+grid, every coefficient vanishes on the smaller grid by the univariate
+root bound, and then is identically zero by induction.
+
+At a nonvanishing grid point $A$ and $\delta$ are integral. Nonzero
+entries exclude collisions at the same position, since the weights are
+distinct. The other collisions were excluded by the product. Each row
+of $I+S$ has norm at most $\sqrt{1+(n-1)B^2}$, so Hadamard's determinant
+inequality bounds $\delta$; $|A_{ij}|\le\delta$ by orthogonality of $Q$.
+For $n=2$, equal squared norms of rows and columns of a scalar
+orthogonal matrix give $A_{11}^2=A_{22}^2$ and $A_{12}^2=A_{21}^2$.
+Either equality prevents injectivity for a single weight.
+\end{proof}
+
+Starting at $P=\{1\}$ and extending the weight set at each step gives
+factors of any orders $n_1,\ldots,n_k\ge3$ with $\prod_i n_i^2$ distinct
+indexed products. This gives orthogonality factors, not Euler magic matrices
+in arbitrary orders.
+
+\paragraph{Verification scope.}
+The Lean declaration \texttt{OrthogonalityProducts.problem92} \cite{lean}
+proves the existence and injectivity assertion of Problem~9.2 for all
+$k\ge1$. The two bounds, Corollary~\ref{cor:euler}, and the order dichotomy
+are written proofs. The Python code checks four quaternion prefixes and
+checks orthogonality, heights, and all products for orders $(4,5,6)$.
+
+\begin{thebibliography}{9}\setlength{\itemsep}{0pt}
+\bibitem{mehat}
+Sanjit Singh Mehat, \emph{Tensor constructions for Euler magic matrices and
+proper examples of orders 9, 27, 81 and 243},
+\href{https://arxiv.org/html/2609.05530v1}{arXiv:2609.05530v1} (2026).
+\bibitem{kominers}
+Scott Duke Kominers, \emph{A proper Euler magic matrix of order 5},
+\href{https://arxiv.org/html/2607.19416v1#S5}{arXiv:2607.19416v1} (2026).
+\bibitem{lean}
+\emph{OrthogonalityProducts.lean}, declaration\\
+\texttt{D5.S3.Arith.Mehat.OrthogonalityProducts.problem92}.
+\href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean}{Lean source at a fixed revision}.
+\end{thebibliography}
+
+\noindent\small \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+\href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

@@ -1,0 +1,23 @@
+{
+  "id": "mehat-2026-problem-92-orthogonality-products",
+  "revision": 1,
+  "problem_ids": [
+    "mehat-2026-problem-92-orthogonality-products"
+  ],
+  "topic": "Distinct indexed products of squared entries of integer orthogonality factors of arbitrary orders",
+  "title": "Distinct products of orthogonality factors in Mehat's Euler magic matrix problems",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer Mehat's Problem 9.2 (arXiv:2609.05530v1, §9): for every positive integer k there are k integer orthogonality factors of order three whose 9^k indexed products of entry squares are distinct. A quaternion family gives an explicit search bound. More generally, given any finite set of distinct positive real weights, a bounded integer orthogonality factor of any order n ≥ 3 extends the weights without collisions. Order two is impossible. In order three, Mehat's tensor reindexing yields proper Euler magic matrices of order 3^k for every k ≥ 2, answering Problem 9.1.",
+  "summary": "The pinned Lean declaration proves all-length existence and injectivity in order three. Written proofs establish the quaternion parameter bound, the proper Euler magic consequence, the height bound in all orders n ≥ 3 and the order-two obstruction. Exact checks cover four quaternion prefixes and one list of orders (4, 5, 6).",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean"
+}
