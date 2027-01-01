@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 103555,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "aab20192cb87117dea2572963afe6254de99e80945b02555f6aeeca9b106a155",
+      "sha256": "aab20192cb87117dea2572963afe6254de99e80945b02555f6aeeca9b106a155"
+    },
+    "source": {
+      "bytes": 18077,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "f8690f9f828cd23ae5f873425ded0eeeff02b4c0115f027cc27c6269c0e4d16f",
+      "sha256": "f8690f9f828cd23ae5f873425ded0eeeff02b4c0115f027cc27c6269c0e4d16f"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Theorems 1 and 2 of the paper by Soufiane Momtaz (6 October 2026, p. 2, doi:10.5281/zenodo.23174020) answer Mehat’s Problems 9.2 and 9.1 (arXiv:2609.05530v1, §9, p. 14) affirmatively for k ≥ 1 and k ≥ 2, respectively. The paper credits Anthropic’s Claude Opus 5.5 with proposing the private-prime construction and the Kronecker extension (p. 6). The 9ᵏ products of entry squares of k order-three orthogonality factors can all be distinct, yielding proper Euler magic matrices of order 3ᵏ for k ≥ 2. Given m ≥ 1 distinct positive real weights p, our note of 20 December 2026 bounds the row length of one added factor A while keeping all 9m weighted squares pAᵢⱼ² positive and distinct. Put h = 9 + 72m². Counting roots in the collision polynomial of Ma and Zhang (v1, Theorem 3) and using the exact row lengths gives bounds of 1 + 3h² on a symmetric grid and 14 + h² on the line R(t,1,2,3) from Mehat’s December uniform package (11 December 2026, NOTE.md, lines 7–17). We recall the explicit sequence, the known Euler consequence and the extension to other orders from Ma and Zhang (v1, 28 November 2026, Theorem 1, Corollary 2 and Theorem 3, doi:10.5281/zenodo.24637127).",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 7,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 103555,
+      "sha256": "aab20192cb87117dea2572963afe6254de99e80945b02555f6aeeca9b106a155",
+      "url": "/api/v1/collected-papers/mehat-2026-problem-92-orthogonality-products/files/pdf?version=7"
+    },
+    "previous_version": "1",
+    "publication": "public",
+    "published_on": "2026-12-31T23:05:05.389747445Z",
+    "record": "mehat-2026-problem-92-orthogonality-products",
+    "repository_name": "10.5281-zenodo.24637126-distinct-products-of-orthogonality-factors-in-mehat-s-euler-magic-matrix",
+    "source": {
+      "bytes": 18077,
+      "sha256": "f8690f9f828cd23ae5f873425ded0eeeff02b4c0115f027cc27c6269c0e4d16f",
+      "url": "/api/v1/collected-papers/mehat-2026-problem-92-orthogonality-products/files/source?version=7"
+    },
+    "title": "Quartic height bounds for Mehat’s Problem 9.2 on distinct products",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": "1",
+        "published_on": "2026-12-31T23:05:05.389747445Z",
+        "revision": "7",
+        "version": 7,
+        "version_label": null
+      }
+    ],
+    "work": "mehat-2026-problem-92-orthogonality-products"
+  }
+}

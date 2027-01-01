@@ -1,11 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this work, cite it."
-title: "Distinct products of orthogonality factors in Mehat's Euler magic matrix problems"
+title: "Quartic height bounds for Mehat’s Problem 9.2 on distinct products"
 authors:
   - name: "Haobo Ma"
   - name: "Wenlin Zhang"
-date-released: "2026-11-29"
-version: "1"
-url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/mehat-2026-problem-92-orthogonality-products?version=1"
-doi: "10.5281/zenodo.24637127"
+date-released: "2026-12-31"
+version: "7"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/mehat-2026-problem-92-orthogonality-products?version=7"
 license: "CC-BY-4.0"

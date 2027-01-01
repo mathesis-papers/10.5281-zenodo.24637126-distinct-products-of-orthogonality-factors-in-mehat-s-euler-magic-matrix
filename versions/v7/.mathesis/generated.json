@@ -1,0 +1,40 @@
+{
+  "generated_paths": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "CONTRIBUTING.md",
+    "LICENSES/CC-BY-4.0.txt",
+    "README.md",
+    "formalization/nodes.json",
+    "manuscript/README.md",
+    "manuscript/checks.txt",
+    "manuscript/metadata.json",
+    "manuscript/note.tex",
+    "manuscript/quartic.py",
+    "manuscript/quartic.txt",
+    "manuscript/verify.py",
+    "paper.json",
+    "paper.pdf",
+    "source.archive"
+  ],
+  "generator_version": "0.1.0",
+  "sha256": {
+    "CHANGELOG.md": "6e1a6598e20d4897ba15a1b7689c9e283214803ba45a7396763cf784bd2f2c51",
+    "CITATION.cff": "e07c956c96b177a1e6c94900d61aa9b3fa76f9ba60d5ee38191efbefd182fecb",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
+    "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
+    "README.md": "e956feb931950e165aa8e24e7f699a8175f1c39739613fc36585ef457a229073",
+    "formalization/nodes.json": "44dd40c2dc349cec5c6d11533cabc9b3fbf87b7a4c9a7d2404512333a1d0f1ef",
+    "manuscript/README.md": "eefe8d2106f8a62931ace95dae717843a8876397bf02bc9dea21bb0c3a698625",
+    "manuscript/checks.txt": "e58c2d9413065789810395eb1f6dd5bea6e831b2f5cb745ebf4187358fe23c53",
+    "manuscript/metadata.json": "71fbe2386241d59d6f03b645964c7e1658f7626481596357b3b1047f506c16bd",
+    "manuscript/note.tex": "9962085a9683b21e716543672ddd482589ea836e1b183fdaa405be3457b76a3f",
+    "manuscript/quartic.py": "1ebab286e26f87c9c6705382f4e2267e8ea702c216dec8c4aabcbc82621fab2b",
+    "manuscript/quartic.txt": "86c2db1bc06ca0ef45dbae38fcf42d55fa3617b8ee54415ff8899db3cd016534",
+    "manuscript/verify.py": "adccd5e119b5cd08ac7d2672358772d4da5c01bdfdfe9499bc08a47cf344cc9f",
+    "paper.json": "5feb352953109e01808fd7cbc98032b21532d1eb2b383de734a9164b07e50efd",
+    "paper.pdf": "aab20192cb87117dea2572963afe6254de99e80945b02555f6aeeca9b106a155",
+    "source.archive": "f8690f9f828cd23ae5f873425ded0eeeff02b4c0115f027cc27c6269c0e4d16f"
+  },
+  "snapshot_identity": "74303d55cd1909075d71e95e819d08264502b97e5d954a7d7233fa5d50b14f51"
+}

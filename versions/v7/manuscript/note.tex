@@ -1,0 +1,557 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Quartic height bounds for Mehat’s Problem 9.2 on distinct products},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Orthogonality factors and Euler magic matrices; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\setlength{\emergencystretch}{1.5em}
+\title{Quartic height bounds for Mehat's Problem~9.2\\
+on distinct products}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{31 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Theorems~1 and~2 of the 6 October 2026 paper by Soufiane Momtaz
+\cite[p.~2]{momtaz} answer Mehat's Problems~9.2 and~9.1
+(arXiv:2609.05530v1, \S9, p.~14) affirmatively for $k\ge1$ and
+$k\ge2$, respectively. The paper credits Anthropic's Claude Opus~5.5
+with proposing the private-prime construction and the Kronecker
+extension \cite[p.~6]{momtaz}. The $9^k$ products of entry squares of $k$
+order-three orthogonality factors can all be distinct, yielding proper
+Euler magic matrices of order $3^k$ for $k\ge2$. Given $m\ge1$ distinct
+positive real weights $p$, our note of 20 December 2026 bounds
+the row length of one added factor $A$ while keeping all $9m$ weighted
+squares $pA_{ij}^2$ positive and distinct. Put $h=9+72m^2$.
+Counting roots in the collision polynomial of Ma and Zhang
+\cite[Theorem~3]{november} and using the exact row lengths gives
+bounds of $1+3h^2$ on a symmetric grid and $14+h^2$
+on the line $R(t,1,2,3)$ from Mehat's December uniform package
+\cite{uniform}. We recall the explicit sequence, the known Euler
+consequence and the extension to other orders from Ma and Zhang
+\cite[v1, Theorem~1, Corollary~2 and Theorem~3]{november}.
+\end{abstract}
+
+\section{The distinct-products question}
+In the section \textquotedblleft Open problems\textquotedblright,
+Mehat \cite[\S9, Problem~9.2, p.~14]{mehat} asks the following question.
+\begin{quote}
+\textquotedblleft Do there exist, for every $k$, orthogonality factors $A_1,\ldots,A_k$
+of order $3$ whose $9^k$ products of entry squares are pairwise distinct?\textquotedblright
+\end{quote}
+An \emph{orthogonality factor} of order $n$ is an integer matrix $A$ with
+$AA^{\mathsf T}=\gamma I_n$, where $\gamma\ne0$ and $I_n$ is the
+identity \cite[Definition~2.1, p.~3]{mehat}. Write $A_e=A_{ij}$ for
+the entry at $e=(i,j)$. Each tuple of positions $(e_1,\ldots,e_k)$ gives
+one product $\prod_{i=1}^k(A_i)_{e_i}^2$.
+
+Mehat \cite[Proposition~7.1, p.~12, and \S9, p.~15]{mehat} gives examples
+through length seven and discusses separation by scale.
+Theorem~1 of \cite[p.~2]{momtaz} gives a positive answer for every $k\ge1$.
+The proof \cite[pp.~3--4]{momtaz} assigns distinct primes greater than $52$
+to eight cells of each factor and uses the Chinese remainder theorem to
+make each prime divide just its assigned cell among all factors.
+Divisibility of a product reveals any such cell chosen, and absence
+of all eight primes for a factor identifies its ninth cell. The paper
+claims no bound on the constants \cite[Scope, p.~2]{momtaz}.
+
+Ma and Zhang \cite[v1, \S1 and Theorems~1 and~3]{november} start with the
+empty product $1$ and use the old products as weights $p$. If all
+$pA_e^2$ are positive and distinct, each determines both $p$ and the
+new position $e$. Iteration recovers the entire tuple. With zero entries excluded, only ratios of squares matching ratios
+of old products can cause collisions.
+How large a factor suffices given only the number of weights?
+
+We measure height by the common row length $\delta$, which bounds
+every absolute entry. For $m$ weights in order three, Ma and Zhang
+\cite[v1, Theorem~3, pp.~2--3]{november} give $(1+2B^2)^{3/2}$ with
+$B=18+144m^2$. Our note of 20 December 2026 reduces the growth
+of this upper bound from $m^6$ to $m^4$. The key is to compute the
+row length exactly once the degree count bounds the parameters.
+
+\section{Two quartic bounds in order three}
+We use the classical rotation formula \cite[Lemma~2.4, (4), p.~4]{mehat}
+and, in the second case, the line in Mehat's uniform package
+\cite[lines 9--13]{uniform}.
+\begin{theorem}\label{quartic}
+Let $P$ consist of $m\ge1$ distinct positive real weights,
+$E=\{1,2,3\}^2$ and $h=9+72m^2$. For integers $a,b,c,d$ put
+$v=(b,c,d)^{\mathsf T}$, $s=v^{\mathsf T}v$ and $Sw=v\times w$ for
+$w\in\R^3$. With $I_3$ the identity, define
+\[
+ R(a,b,c,d)=(a^2-s)I_3+2vv^{\mathsf T}+2aS .
+\]
+For each family in the table one can choose integer parameters in the
+indicated range so that $A$ has no zero entry and $(p,e)\mapsto pA_e^2$
+is injective on $P\times E$, where $A_e$ is the entry at position $e$.
+In both cases the positive integer $\delta$ satisfies
+$AA^{\mathsf T}=\delta^2 I_3$ and $\max_{e\in E}|A_e|\le\delta$.
+\[
+\begin{array}{l@{\qquad}l@{\qquad}l}
+\toprule
+ A & \text{Parameter range} & \text{Row length}\\
+\midrule
+ R(1,x,y,z)& |x|,|y|,|z|\le h & \delta=1+x^2+y^2+z^2\le1+3h^2\\
+ R(t,1,2,3)& |t|\le h & \delta=t^2+14\le14+h^2\\
+\bottomrule
+\end{array}
+\]
+\end{theorem}
+
+\begin{proof}[Proof for the symmetric grid]
+Use the classical Euler--Rodrigues quaternion rotation formula in the
+convention of Mehat \cite[Lemma~2.4, (4), p.~4]{mehat}, with first
+coordinate one. Equivalently, scale the unit-quaternion rotation of
+Sol\`a \cite[\S2.5, (115) and (117), p.~25]{sola} by the squared norm
+of the original quaternion. With $v=(x,y,z)^{\mathsf T}$, we have $A=(1-s)I_3+2vv^{\mathsf T}+2S$, so
+\[
+ A=
+\begin{pmatrix}
+ 1+x^2-y^2-z^2&2(xy-z)&2(xz+y)\\
+ 2(xy+z)&1-x^2+y^2-z^2&2(yz-x)\\
+ 2(xz-y)&2(yz+x)&1-x^2-y^2+z^2
+ \end{pmatrix}.
+\]
+Since $S^2=vv^{\mathsf T}-sI_3$ and $Sv=0$, the symmetric part commutes
+with $S$. Multiplying gives
+\[
+ AA^{\mathsf T}=(1-s)^2I_3+4vv^{\mathsf T}-4S^2=(1+s)^2I_3 .
+\]
+In particular every row has length $\delta=1+s=\det(I_3+S)$, where the
+last equality follows by expansion. Compare M\"uller
+\cite[proof of Theorem~1.2, p.~5]{muller}, with $(x,y,z)=(c,-b,a)$.
+This retains the exact quadratic
+determinant where the general estimate bounds it by a product of three
+row lengths.
+
+Use the collision polynomial of Ma and Zhang
+\cite[v1, proof of Theorem~3, p.~3]{november}, ordering $E$ lexicographically.
+\begin{equation}\label{prod}
+ F=\prod_{e\in E} A_e\ \prod_{e<f}\ \prod_{(p,q)\in P^2}
+ (pA_e^2-qA_f^2)\quad\text{in }\R[x,y,z].
+\end{equation}
+Each entry is nonzero as a polynomial. No two are proportional. The three
+diagonal entries have constant term one and different quadratic parts. The other
+entries have zero constant term and occur in pairs with a common quadratic
+monomial and opposite linear terms. Different pairs use different monomials.
+Thus each difference factors into two nonzero polynomials
+$\sqrt p\,A_e\pm\sqrt q\,A_f$, so $F\ne0$.
+
+Each entry has degree at most two in each variable. The $36$ pairs of
+positions each contribute $m^2$ differences of degree at most four.
+Thus the degree of $F$ in each variable is at most $9\cdot2+36m^2\cdot4=2h$.
+Apply the polynomial grid lemma over $\R$ \cite[Lemma~2.1]{alon}
+(see also the integer version \cite[Lemma~2.1]{at}).
+If $F$ vanished on $\{-h,\ldots,h\}^3$, fixing two grid coordinates
+would give $2h+1$ roots in the third. Every coefficient would then
+vanish on the two-dimensional grid. Repeating twice would force $F=0$.
+
+Choose a grid point where $F\ne0$. The entries are nonzero integers and
+different positions cannot collide. At the same position, distinct weights
+give distinct values because the entry is nonzero. Finally
+$|A_e|\le 1+x^2+y^2+z^2\le 1+3h^2$ by the row length identity.
+\end{proof}
+
+\subsection*{Proof on the line in Mehat's uniform construction}
+Mehat's uniform package of 11 December 2026
+\cite[lines 7--17]{uniform} gives the line $R(t,1,2,3)$,
+nonproportionality, finite root exclusion and iteration. For positive
+integer products it also gives the choice $t=1000\max(P)+1$.
+The companion package \cite{mixed} proves separation starting with
+any finite family of distinct positive integer weights. For the second part of Theorem~\ref{quartic} we compare the
+\href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean}{four-parameter Lean proof} with the line construction.
+Counting roots removes the dependence on the largest weight.
+
+\paragraph{1. Choose a factor.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean#L29-L32}{\texttt{quaternionMatrix}} the four integer parameters are free.
+With $v=(b,c,d)^{\mathsf T}$ and $s=v^{\mathsf T}v$, the same
+multiplication as above gives $RR^{\mathsf T}=(a^2+s)^2I_3$ in
+\href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean#L129-L136}{\texttt{quaternion\_orth}}.
+On Mehat's line \cite[lines 9--11]{uniform} this is $(t^2+14)^2I_3$, with
+\[
+ R(t,1,2,3)=
+ \begin{pmatrix}
+ t^2-12&4-6t&6+4t\\
+ 4+6t&t^2-6&12-2t\\
+ 6-4t&12+2t&t^2+4
+ \end{pmatrix}.
+\]
+
+\paragraph{2. Rule out identical products.}
+In Lean the old products may be any distinct nonzero integers.
+For a common position, \href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean#L73-L92}{\texttt{collision\_ne\_zero}} evaluates
+at $(1,2,3,4)$, where every entry is nonzero. For different positions,
+\href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean#L62-L66}{\texttt{separatingPoint\_spec}} supplies a tuple where the first
+entry vanishes and the second does not.
+
+On the line the three monic quadratics have distinct constant terms.
+The six linear polynomials have distinct roots
+$\pm2/3,\ \pm3/2,\ \pm6$ \cite[lines 9--11]{uniform}.
+Thus the nine entry polynomials are nonzero and pairwise
+nonproportional even over $\R$. For positive real weights the
+factorization in the grid proof rules out an identity between
+different positions. A common position requires only distinct weights.
+
+\paragraph{3. Choose one point for all products.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean#L94-L128}{\texttt{extend\_products}} the product of the entries and the
+collision differences for all ordered pairs of distinct choices is
+nonzero. The lemma \href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean#L42-L48}{\texttt{integer\_nonzero\_point}} uses
+\href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean#L46}{\texttt{MvPolynomial.funext}} to find an integer tuple where it
+stays nonzero. To quantify the finite exclusion in Mehat
+\cite[line 13]{uniform}, substitute the line entries into \eqref{prod}.
+Taking each unordered pair of positions just once gives a nonzero
+polynomial $G$ of degree at most $18+144m^2=2h$. Of the $2h+1$
+integers from $-h$ to $h$, some $t$ satisfies $G(t)\ne0$.
+Then all $9m$ weighted squares are positive and distinct, and
+\[
+ \max_{e\in E}|R(t,1,2,3)_e|\le\delta=t^2+14\le14+h^2 .
+\]
+
+\paragraph{4. Iterate.}
+Starting with the empty product $1$, \href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean#L146-L184}{\texttt{factors\_all}}
+adds one factor and recovers both the old index and the new position from
+a product. The declaration \href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean#L185}{\texttt{problem92}} gives the assertion
+of Problem~9.2. On the line, start with $P_0=\{1\}$. At step $i$
+apply the preceding bound with $P=P_{i-1}$ to choose $A_i$ and put
+\[
+ P_i=\{p(A_i)_e^2:p\in P_{i-1},\ e\in E\}.
+\]
+Every element of $P_i$ is positive and determines its unique pair
+$(p,e)$. Hence $|P_i|=9|P_{i-1}|=9^i$, and the induction in
+Mehat \cite[lines 13--17]{uniform} recovers all $i$ positions.
+This proves the line case of Theorem~\ref{quartic} and recovers
+the distinct-products assertion for each length. The two Euler diagonal
+conditions require a further step.\qed
+
+\newpage
+\section{A single sequence and the Euler consequence}
+For an explicit sequence we recall Ma and Zhang
+\cite[v1, Theorem~1, pp.~1--2]{november}. Specialize the same classical
+rotation formula \cite[Lemma~2.4, (4), p.~4]{mehat} at $(1,t,t^2,t^4)$
+and write $D(t)=R(1,t,t^2,t^4)$.
+\begin{theorem}\label{thm:main}
+Let $E=\{1,2,3\}^2$. There is a family $D(t)\in\mathbb Z^{3\times3}$ for integers
+$t\ge2$, with all entries nonzero and
+$D(t)D(t)^{\mathsf T}=(1+t^2+t^4+t^8)^2I_3$, where $I_3$ is the identity. Write $D_e(t)$ for entry $e$.
+For every nonempty finite set $P$ of $m$ positive integers, some integer
+$2\le t\le 2+288m^2$ makes the map
+\[
+ P\times E\longrightarrow\mathbb Z_{>0},\qquad
+ (p,e)\longmapsto pD_e(t)^2
+\]
+injective. In particular, there is a sequence of such factors with parameters
+$2\le t_i\le 2+288\cdot81^{i-1}$ for $i\ge1$ in which the first $k$ factors
+give distinct values of $\prod_{i=1}^k D_{e_i}(t_i)^2$ on $E^k$ for every $k\ge1$.
+\end{theorem}
+
+\begin{proof}
+Take
+\[
+ D(t)=\begin{pmatrix}
+  1+t^2-t^4-t^8 & 2(t^3-t^4) & 2(t^5+t^2)\\
+  2(t^3+t^4) & 1-t^2+t^4-t^8 & 2(t^6-t)\\
+  2(t^5-t^2) & 2(t^6+t) & 1-t^2-t^4+t^8
+ \end{pmatrix}.
+\]
+The identity in Mehat's Lemma~2.4 \cite[(4), p.~4]{mehat}
+gives the stated orthogonality constant. For
+$t\ge2$ the diagonal signs are $-, -, +$, since
+$t^8>1+t^2+t^4$. The upper entry in position $(1,2)$ is negative,
+and the other five off-diagonal entries are positive. Thus each absolute
+entry $|D_e(t)|$ agrees on this interval with a strictly positive polynomial
+$g_e(t)$ obtained by fixing its sign.
+
+No two $g_e$ are proportional over $\mathbb R$. The three diagonal
+polynomials have degree eight and leading coefficient one. The first two
+have different coefficients of $t^4$, and the third has a different constant
+coefficient from both. Off the diagonal the degrees are four, five and six,
+each occurring twice. Each pair of the same degree has leading coefficient
+two and opposite signs on its lower-degree term.
+
+If $e$ is the same in two choices, positivity of $g_e(t)$ ensures that
+different $p$ cannot give equal values. For each unordered pair of distinct
+positions $e,d$, fix an ordering. For any $p,q\in P$, a collision between
+$(p,e)$ and $(q,d)$ occurs exactly when
+\[
+ \sqrt p\,g_e(t)-\sqrt q\,g_d(t)=0.
+\]
+The polynomial on the left is nonzero by nonproportionality and has degree
+at most eight, so it has at most eight real roots. There are
+$\binom92m^2$ such equations, excluding at most $288m^2$ integers.
+The stated interval contains one more integer than that. Testing
+distinctness of the integer products directly avoids numerical square roots.
+
+Start with $P_0=\{1\}$, the empty product. At step $i$ take the least
+admissible $t_i$ in the interval for $P_{i-1}$ and put
+$P_i=\{pD_e(t_i)^2:p\in P_{i-1},\ e\in E\}$. Injectivity at each extension
+preserves distinctness of indexed choices, so $|P_i|=9^i$ by induction.
+Substituting $m=9^{i-1}$ gives the bound on $t_i$.
+\end{proof}
+
+\subsection*{The Euler consequence}
+Mehat also poses Problem~9.1 \cite[\S9, p.~14]{mehat}.
+\begin{quote}
+\textquotedblleft Does a proper Euler magic matrix exist in every order $3^k$, $k\ge2$?\textquotedblright
+\end{quote}
+Proper Euler magic means precisely the conditions below, by
+M\"uller \cite[Definition~1.1, pp.~1--2]{muller} over $\Z$ and
+Mehat \cite[Definition~1.1, p.~1]{mehat}.
+Theorem~2 of \cite[p.~2, proof on p.~4]{momtaz} gives the affirmative
+answer. We recall the factor proof of Ma and Zhang
+\cite[v1, Corollary~2, p.~2]{november}.
+\begin{corollary}\label{cor:euler}
+For each integer $k\ge2$ there is an integer matrix $M$ of order
+$n=3^k$ with $MM^{\mathsf T}=\gamma I_n$ for some $\gamma>0$, where
+$I_n$ is the identity. The main and opposite diagonals each have
+square sum $\gamma$, and all $n^2$ entry squares are distinct.
+\end{corollary}
+
+\begin{proof}
+Use the first $k$ factors of Theorem~\ref{thm:main}. Group them in pairs
+if $k$ is even, and in one triple followed by pairs if $k$ is odd.
+For each block use Mehat's reindexings \cite[Corollary~3.11, p.~8]{mehat}
+over the three-element field $\mathbb F_3$,
+\[
+ L_9=\begin{pmatrix}1&1\\2&1\end{pmatrix},
+ \qquad
+ L_{27}=\begin{pmatrix}0&0&1\\1&1&0\\1&2&0\end{pmatrix}.
+\]
+For a block $A_1,\ldots,A_r$ of length $r=2$ or $3$, index the rows
+and columns by base-three digit vectors $v,w\in\mathbb F_3^r$ in
+lexicographic order. Numbering rows and columns of each factor from zero, the entry
+is $\prod_{j=1}^r(A_j)_{(L_{3^r}v)_j,w_j}$ \cite[Definition~3.1, p.~4]{mehat}.
+Mehat's corollary makes each block Euler magic with constant the product
+of its factor constants. The Kronecker product of the blocks is Euler magic
+by Kominers's product rule
+\cite[\S5, p.~6]{kominers}, as used by Mehat
+\cite[Lemma~3.13, p.~9, and Theorem~5.3, p.~11]{mehat}, with constant
+$\gamma=\prod_{i=1}^k(1+t_i^2+t_i^4+t_i^8)^2$.
+By Mehat \cite[Lemma~3.12, pp.~8--9]{mehat} the block product is a single
+reindexed tensor product. Reindexing permutes the entries, so the final
+entry squares are exactly the indexed products in Theorem~\ref{thm:main},
+with their multiplicities \cite[Proposition~6.1, pp.~11--12]{mehat}.
+They are pairwise distinct.
+\end{proof}
+
+Mehat's AI-assisted Householder construction of 6 December 2026
+\cite[\S6, Corollary~5, p.~8]{house} gives the broader classification.
+A proper integer Euler magic matrix of positive order $n$ exists
+exactly when $n=1$ or $n\ge4$. It covers $3^k\ge9$ for $k\ge2$ and
+settles the odd orders in Problem~9.3
+\cite[\S9, p.~15]{mehat}, beyond the scope of our tensor argument.
+The classification alone does not supply the factors of Problem~9.2.
+Mehat's 11 December uniform package \cite[line 17]{uniform} obtains the
+Euler conclusion from the line factors. The companion package
+\cite{mixed} treats positive integer weights and mixed orders.
+
+\section{The extension in other orders}
+We recall the general construction of Ma and Zhang
+\cite[v1, Theorem~3, pp.~2--3]{november}.
+Kominers \cite[\S5, p.~6]{kominers} discusses Cayley parametrization
+and the coincidence locus under the two Euler diagonal conditions.
+For orthogonality alone in orders $n\ge3$, signed permutations separate
+the positions. The order-two square equalities also appear in Mehat's
+original verification archive,
+\href{https://github.com/Bome2017/run004-euler-magic-verification/blob/b9b4821f2078fcd75c7786e760f336c7688ced30/src/EulerKronecker.lean#L45-L103}{\texttt{EulerKronecker.lean}, lines 45--103}.
+
+\begin{theorem}\label{thm:cayley}
+Let $P$ consist of $m\ge1$ distinct positive real numbers. For every integer $n\ge3$
+there is an integer matrix $A$ of order $n$ with no zero entries and
+$AA^{\mathsf T}=\delta^2 I_n$ for a positive integer $\delta$, where $I_n$ is the identity, such that
+$(p,i,j)\mapsto p A_{ij}^{2}$ on $P\times\{1,\ldots,n\}^2$ is injective.
+Writing
+\[
+ B=2n^2+4\binom{n^2}{2}m^2,
+\]
+one can take $|A_{ij}|\le\delta\le (1+(n-1)B^2)^{n/2}$.
+In order one $A=(1)$ works. In order two no such matrix exists.
+\end{theorem}
+
+\begin{proof}
+For $n\ge3$ use the Cayley parametrization, discussed by Kominers
+\cite[\S5, p.~6]{kominers} with reference to Liebeck and Osborne
+\cite[pp.~131--133]{liebeck}; see also M\"uller
+\cite[Remark~2.3, p.~5]{muller} for the classical Cayley inverse.
+Take a real skew-symmetric matrix $S$
+whose entries above the diagonal are independent variables. Write $I=I_n$,
+let $\delta=\det(I+S)$ and set
+\[
+ Q=(I-S)(I+S)^{-1},\qquad A=2\operatorname{adj}(I+S)-\delta I=\delta Q.
+\]
+Indeed $I-S=2I-(I+S)$. The matrix $I+S$ is invertible, since
+$(I+S)v=0$ would give $\|v\|^2=0$ on multiplication by $v^{\mathsf T}$.
+Its determinant is positive by continuity along $uS$ for $0\le u\le1$.
+The matrices $I+S$ and $I-S$ commute and are transposes, so $Q$ belongs
+to $SO(n)$, the group of real orthogonal matrices of determinant one.
+
+\pagebreak[4]
+Conversely, if $Q\in SO(n)$ has no eigenvalue $-1$, then
+$S=(I-Q)(I+Q)^{-1}$ is skew-symmetric (transpose and use
+$Q^{\mathsf T}=Q^{-1}$), and gives $Q$ by the displayed formula. These
+$Q$ are dense in $SO(n)$. In the real orthogonal block form, pair the
+$-1$ eigenvalues (there are an even number), and replace each resulting
+rotation block of angle $\pi$ by one with angle tending to $\pi$.
+
+For any two different positions $e=(i,j)$ and $d=(r,s)$, there is a signed
+permutation in $SO(n)$ with $|Q_e|=1$ and $Q_d=0$. Choose a permutation
+sending column $j$ to row $i$ but not column $s$ to row $r$.
+If $s=j$ or $r=i$, the latter is automatic. Otherwise there are at least
+two rows left for column $s$, and one is not $r$. Complete the permutation
+and change one column sign if its determinant is $-1$. In particular,
+every position is nonzero on some matrix. By density and continuity,
+$A_e$ is a nonzero polynomial for every $e$, and for any $p,q\in P$ and
+distinct positions $e,d$, the polynomial $p A_e^2-q A_d^2$ is nonzero.
+Indeed $pQ_e^2-qQ_d^2$ is nonzero at the corresponding signed
+permutation and hence also at some Cayley matrix, where $\delta>0$.
+
+Take the product of the $n^2$ entry polynomials and all collision
+polynomials, using one ordering of each unordered pair $\{e,d\}$ and all
+$(p,q)\in P^2$. This product is nonzero over $\mathbb R$. Each variable
+occurs in at most two positions of $I+S$, so each determinant or cofactor
+has degree at most two in that variable. The product therefore has
+degree at most $B$ in each variable. By the grid lemma
+\cite[Lemma~2.1]{alon} used in Theorem~\ref{quartic}, it cannot
+vanish everywhere on $\{0,\ldots,B\}^{n(n-1)/2}$.
+
+At a nonvanishing grid point $A$ and $\delta$ are integral. Nonzero
+entries exclude collisions at the same position, since the weights are
+distinct. The other collisions were excluded by the product. Each row
+of $I+S$ has norm at most $\sqrt{1+(n-1)B^2}$, so Hadamard's determinant
+inequality gives the stated bound for $\delta$. Orthogonality of $Q$
+gives $|A_{ij}|\le\delta$. In order one the map is $p\mapsto p$.
+For $n=2$, $AA^{\mathsf T}=\delta^2 I_2$ with $\delta>0$ gives
+$A^{\mathsf T}A=\delta^2I_2$ by invertibility. Comparing row and column
+norms gives $A_{11}^2=A_{22}^2$ and $A_{12}^2=A_{21}^2$.
+Either equality prevents injectivity for a single weight, as also proved by
+\href{https://github.com/Bome2017/run004-euler-magic-verification/blob/b9b4821f2078fcd75c7786e760f336c7688ced30/src/EulerKronecker.lean#L97-L103}{\texttt{not\_isProper\_two}} in Mehat's original archive.
+\end{proof}
+
+As in Ma and Zhang \cite[v1, after Theorem~3, p.~3]{november}, start with
+$P=\{1\}$ and at each step replace $P$ by the weighted squares. For any
+list $n_1,\ldots,n_k\ge3$, $k\ge1$, this gives integer orthogonality
+factors of these orders with $\prod_i n_i^2$ distinct positive indexed
+products. Indeed, equality of two products forces equality of the last
+positions and the preceding products, so induction recovers every
+position. The Euler diagonal conditions in arbitrary orders would
+require a further argument.
+
+\section{Verification and scope}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean#L185-L188}{\texttt{OrthogonalityProducts.problem92}} proves the
+\href{https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean#L23-L26}{existence and injectivity statement} of
+Problem~9.2 separately for every $k\ge1$.
+In Mehat's uniform package \cite{uniform}, for any positive integer $B$,
+the lemma
+\href{https://github.com/Bome2017/euler-magic-powers-of-three-uniform/blob/ba03a2c6fae70b9f7f0e05694b1ad03566bae568/audit/Separation.lean#L65-L83}{\texttt{separate}} recovers a positive
+integer weight at most $B$ and its position at $t=1000B+1$, and
+\href{https://github.com/Bome2017/euler-magic-powers-of-three-uniform/blob/ba03a2c6fae70b9f7f0e05694b1ad03566bae568/audit/Separation.lean#L108}{\texttt{uniformProducts}} gives positive
+distinct products for every length.
+The companion \href{https://github.com/Bome2017/euler-magic-mixed-orders/blob/2efb5acf0a56a3cc85ef10097ba220f1c05eed4d/lean/WeightedProducts.lean#L18}{\texttt{weightedProducts}}
+\cite{mixed} allows any finite injective family of positive integer
+starting weights. Mehat's \href{https://github.com/Bome2017/euler-magic-powers-of-three-uniform/blob/ba03a2c6fae70b9f7f0e05694b1ad03566bae568/audit/TensorBridge.lean#L19}{\texttt{uniformEuler}}
+proves the existence in Corollary~\ref{cor:euler} using the
+\href{https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.05530/Papers/arxiv_2609_05530/PropernessAndNine.lean#L986-L996}{conditional tensor theorem} in
+Google DeepMind's Gemini~4 formalization. Its
+\href{https://github.com/google-deepmind/formal-papers-2026/blob/18792c65c1a00793f457747d168fb4eef3dd5513/arxiv/2609.05530/Papers/arxiv_2609_05530/Basic.lean#L65-L92}{definitions} require a nonzero
+constant, necessarily positive as a row sum of squares.
+
+The two quartic estimates, the sequence with its bounds at each
+step, the realization of Corollary~\ref{cor:euler} using that sequence,
+Theorem~\ref{thm:cayley} and the mixed-order consequence have written proofs.
+The Python checks cover four prefixes for each order-three construction
+and one list of orders $(4,5,6)$. The latter example and the checks for
+Theorem~\ref{thm:main} come from Ma and Zhang \cite[v1, source archive]{november}.
+
+This result was found with trureturing, the authors' AI orchestration system; its Codex agents wrote the proof and the Lean formalization, and the note is deposited only after an independent review passes it.
+
+\newpage
+\begin{thebibliography}{99}
+\raggedright
+\setlength{\itemsep}{3pt}
+\bibitem{mehat}
+Sanjit Singh Mehat, \emph{Tensor constructions for Euler magic matrices and
+proper examples of orders 9, 27, 81 and 243},
+\href{https://arxiv.org/pdf/2609.05530v1}{arXiv:2609.05530v1} (1 September 2026).
+The \href{https://github.com/Bome2017/run004-euler-magic-verification/blob/d2dfc8894564a77d2d12aff0653231df70c2a235/manuscript/paper.pdf#page=15}{archival commit \texttt{d2dfc88}, p.~15}
+credits ChatGPT with mathematical derivations, Aristotle with help on
+the original Lean development, Claude with research and checks, and
+Codex with archival verification.
+\bibitem{momtaz}
+Soufiane Momtaz, \emph{Private Primes and Proper Euler Magic Matrices in
+Every Order $3^k$, $k\ge2$}, Zenodo (6 October 2026).
+\href{https://doi.org/10.5281/zenodo.23174020}{doi:10.5281/zenodo.23174020}.
+The disclosure on p.~6 reports that Anthropic's Claude Opus~5.5 proposed
+the private-prime construction and Kronecker extension, reviewed the
+argument, wrote the verification script and drafted the manuscript.
+\bibitem{november}
+Haobo Ma and Wenlin Zhang, \emph{Distinct products of orthogonality factors
+in Mehat's Euler magic matrix problems}, v1 of this note, Zenodo
+(28 November 2026).
+\href{https://doi.org/10.5281/zenodo.24637127}{doi:10.5281/zenodo.24637127}.
+\bibitem{uniform}
+Sanjit Singh Mehat, \emph{Uniform proper Euler magic matrices at powers of three},
+v1.0.0 (11 December 2026), \href{https://github.com/Bome2017/euler-magic-powers-of-three-uniform/blob/ba03a2c6fae70b9f7f0e05694b1ad03566bae568/NOTE.md#L7-L17}{\texttt{NOTE.md}}, lines 7--17.
+\bibitem{mixed}
+Sanjit Singh Mehat, \emph{Proper integer Euler magic matrices of order seven
+and mixed orders}, v1.0.0 (11 December 2026),
+\href{https://github.com/Bome2017/euler-magic-mixed-orders/blob/2efb5acf0a56a3cc85ef10097ba220f1c05eed4d/lean/WeightedProducts.lean}{\texttt{WeightedProducts.lean}}.
+Both 11 December packages report mathematical contributions from
+ChatGPT, research and verification assistance from Claude and
+formalization work by Codex.
+\bibitem{house}
+Sanjit Singh Mehat, \emph{Householder Families of Proper Euler Magic Matrices},
+\href{https://arxiv.org/pdf/2612.14690v1}{arXiv:2612.14690v1} (6 December 2026).
+The acknowledgements on p.~10 report AI assistance with proofs, bounds,
+the geometric extension, code and writing.
+\bibitem{muller}
+Peter M\"uller, \emph{On Euler's magic matrices of sizes 3 and 8},
+\href{https://arxiv.org/pdf/2504.16260v2}{arXiv:2504.16260v2} (2025).
+\emph{Acta Arithmetica} \textbf{222} (2026), 71--82.
+\href{https://doi.org/10.4064/aa250422-2-8}{doi:10.4064/aa250422-2-8}.
+\bibitem{sola}
+Joan Sol\`a, \emph{Quaternion kinematics for the error-state Kalman filter},
+\href{https://arxiv.org/pdf/1711.02508v1#page=25}{arXiv:1711.02508v1} (2017).
+\bibitem{alon}
+Noga Alon, \emph{Combinatorial Nullstellensatz},
+\emph{Combinatorics, Probability and Computing} \textbf{8} (1999), 7--29.
+\href{https://doi.org/10.1017/S0963548398003411}{doi:10.1017/S0963548398003411}.
+\href{https://web.math.princeton.edu/~nalon/PDFS/null2.pdf#page=2}{Author copy, Lemma~2.1}.
+\bibitem{at}
+Noga Alon and Michael Tarsi, \emph{Colorings and orientations of graphs},
+\emph{Combinatorica} \textbf{12} (1992), 125--134.
+\href{https://doi.org/10.1007/BF01204715}{doi:10.1007/BF01204715}.
+\href{https://web.math.princeton.edu/~nalon/PDFS/chrom3.pdf#page=4}{Author copy, Lemma~2.1}.
+\bibitem{kominers}
+Scott Duke Kominers, \emph{A proper Euler magic matrix of order 5},
+\href{https://arxiv.org/pdf/2607.19416v1#page=6}{arXiv:2607.19416v1} (2026).
+Kominers credits Claude Opus~4.8 and GPT-5.5 Pro for computational and
+coding assistance (p.~1), including Claude's help with the \S4 search.
+\bibitem{liebeck}
+Hans Liebeck and Anthony Osborne,
+\emph{The Generation of All Rational Orthogonal Matrices},
+The American Mathematical Monthly \textbf{98} (1991), no.~2, 131--133.
+\href{https://doi.org/10.1080/00029890.1991.11995715}{doi:10.1080/00029890.1991.11995715}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

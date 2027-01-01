@@ -1,0 +1,8 @@
+grid k=1  q=(1, 2, 3, 7)  delta=63  products=9
+grid k=2  q=(1, 2, 3, 15)  delta=239  products=81
+grid k=3  q=(1, 2, 6, 17)  delta=330  products=729
+grid k=4  q=(1, 2, 7, 27)  delta=783  products=6561
+line k=1  q=(81, 1, 2, 3)  delta=6575  products=9
+line k=2  q=(5841, 1, 2, 3)  delta=34117295  products=81
+line k=3  q=(472401, 1, 2, 3)  delta=223162704815  products=729
+line k=4  q=(38263761, 1, 2, 3)  delta=1464115405865135  products=6561

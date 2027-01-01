@@ -1,5 +1,5 @@
 {
-  "doi": "10.5281/zenodo.24637127",
+  "doi": null,
   "reading": {
     "en": "https://papers.trureturing.org/10.5281-zenodo.24637126-distinct-products-of-orthogonality-factors-in-mehat-s-euler-magic-matrix/en/",
     "zh": "https://papers.trureturing.org/10.5281-zenodo.24637126-distinct-products-of-orthogonality-factors-in-mehat-s-euler-magic-matrix/zh/"
@@ -8,7 +8,7 @@
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24637126-distinct-products-of-orthogonality-factors-in-mehat-s-euler-magic-matrix/",
   "slides": [],
-  "version": 1,
+  "version": 7,
   "visualizations": [],
   "work": "mehat-2026-problem-92-orthogonality-products"
 }

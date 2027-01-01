@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:mehat-2026-problem-92-orthogonality-products:7:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean"
+      },
+      "lineage": "collected:mehat-2026-problem-92-orthogonality-products:s1",
+      "macros": {
+        "\\R": "\\mathbb R",
+        "\\Z": "\\mathbb Z"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mehat-2026-problem-92-orthogonality-products",
+      "scope": "in_scope",
+      "statement": "Let $P$ consist of $m\\ge1$ distinct positive real weights,\n$E=\\{1,2,3\\}^2$ and $h=9+72m^2$. For integers $a,b,c,d$ put\n$v=(b,c,d)^{\\mathsf T}$, $s=v^{\\mathsf T}v$ and $Sw=v\\times w$ for\n$w\\in\\R^3$. With $I_3$ the identity, define\n\\[\n R(a,b,c,d)=(a^2-s)I_3+2vv^{\\mathsf T}+2aS .\n\\]\nFor each family in the table one can choose integer parameters in the\nindicated range so that $A$ has no zero entry and $(p,e)\\mapsto pA_e^2$\nis injective on $P\\times E$, where $A_e$ is the entry at position $e$.\nIn both cases the positive integer $\\delta$ satisfies\n$AA^{\\mathsf T}=\\delta^2 I_3$ and $\\max_{e\\in E}|A_e|\\le\\delta$.\n\\[\n\\begin{array}{l@{\\qquad}l@{\\qquad}l}\n\\toprule\n A & \\text{Parameter range} & \\text{Row length}\\\\\n\\midrule\n R(1,x,y,z)& |x|,|y|,|z|\\le h & \\delta=1+x^2+y^2+z^2\\le1+3h^2\\\\\n R(t,1,2,3)& |t|\\le h & \\delta=t^2+14\\le14+h^2\\\\\n\\bottomrule\n\\end{array}\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Quartic height bounds for Mehat’s Problem 9.2 on distinct products",
+      "toolchain": null,
+      "version": 7,
+      "work": "mehat-2026-problem-92-orthogonality-products"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:mehat-2026-problem-92-orthogonality-products:7:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean"
+      },
+      "lineage": "collected:mehat-2026-problem-92-orthogonality-products:s2",
+      "macros": {
+        "\\R": "\\mathbb R",
+        "\\Z": "\\mathbb Z"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mehat-2026-problem-92-orthogonality-products",
+      "scope": "in_scope",
+      "statement": "Let $E=\\{1,2,3\\}^2$. There is a family $D(t)\\in\\mathbb Z^{3\\times3}$ for integers\n$t\\ge2$, with all entries nonzero and\n$D(t)D(t)^{\\mathsf T}=(1+t^2+t^4+t^8)^2I_3$, where $I_3$ is the identity. Write $D_e(t)$ for entry $e$.\nFor every nonempty finite set $P$ of $m$ positive integers, some integer\n$2\\le t\\le 2+288m^2$ makes the map\n\\[\n P\\times E\\longrightarrow\\mathbb Z_{>0},\\qquad\n (p,e)\\longmapsto pD_e(t)^2\n\\]\ninjective. In particular, there is a sequence of such factors with parameters\n$2\\le t_i\\le 2+288\\cdot81^{i-1}$ for $i\\ge1$ in which the first $k$ factors\ngive distinct values of $\\prod_{i=1}^k D_{e_i}(t_i)^2$ on $E^k$ for every $k\\ge1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Quartic height bounds for Mehat’s Problem 9.2 on distinct products",
+      "toolchain": null,
+      "version": 7,
+      "work": "mehat-2026-problem-92-orthogonality-products"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:mehat-2026-problem-92-orthogonality-products:7:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean"
+      },
+      "lineage": "collected:mehat-2026-problem-92-orthogonality-products:s3",
+      "macros": {
+        "\\R": "\\mathbb R",
+        "\\Z": "\\mathbb Z"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mehat-2026-problem-92-orthogonality-products",
+      "scope": "in_scope",
+      "statement": "For each integer $k\\ge2$ there is an integer matrix $M$ of order\n$n=3^k$ with $MM^{\\mathsf T}=\\gamma I_n$ for some $\\gamma>0$, where\n$I_n$ is the identity. The main and opposite diagonals each have\nsquare sum $\\gamma$, and all $n^2$ entry squares are distinct.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Quartic height bounds for Mehat’s Problem 9.2 on distinct products",
+      "toolchain": null,
+      "version": 7,
+      "work": "mehat-2026-problem-92-orthogonality-products"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:mehat-2026-problem-92-orthogonality-products:7:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean"
+      },
+      "lineage": "collected:mehat-2026-problem-92-orthogonality-products:s4",
+      "macros": {
+        "\\R": "\\mathbb R",
+        "\\Z": "\\mathbb Z"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mehat-2026-problem-92-orthogonality-products",
+      "scope": "in_scope",
+      "statement": "Let $P$ consist of $m\\ge1$ distinct positive real numbers. For every integer $n\\ge3$\nthere is an integer matrix $A$ of order $n$ with no zero entries and\n$AA^{\\mathsf T}=\\delta^2 I_n$ for a positive integer $\\delta$, where $I_n$ is the identity, such that\n$(p,i,j)\\mapsto p A_{ij}^{2}$ on $P\\times\\{1,\\ldots,n\\}^2$ is injective.\nWriting\n\\[\n B=2n^2+4\\binom{n^2}{2}m^2,\n\\]\none can take $|A_{ij}|\\le\\delta\\le (1+(n-1)B^2)^{n/2}$.\nIn order one $A=(1)$ works. In order two no such matrix exists.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Quartic height bounds for Mehat’s Problem 9.2 on distinct products",
+      "toolchain": null,
+      "version": 7,
+      "work": "mehat-2026-problem-92-orthogonality-products"
+    }
+  ]
+}

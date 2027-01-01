@@ -1,23 +1,23 @@
 {
   "id": "mehat-2026-problem-92-orthogonality-products",
-  "revision": 1,
+  "revision": 7,
   "problem_ids": [
     "mehat-2026-problem-92-orthogonality-products"
   ],
-  "topic": "Distinct indexed products of squared entries of integer orthogonality factors of arbitrary orders",
-  "title": "Distinct products of orthogonality factors in Mehat's Euler magic matrix problems",
+  "topic": "Row-length bounds for an order-three orthogonality factor separating weighted entry squares in Mehat’s Problem 9.2",
+  "title": "Quartic height bounds for Mehat’s Problem 9.2 on distinct products",
   "creators": [
     {
-      "name": "Haobo Ma",
-      "affiliation": "ChronoAI Pte Ltd, Singapore"
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
     },
     {
-      "name": "Wenlin Zhang",
-      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
     }
   ],
-  "abstract": "We answer Mehat's Problem 9.2 (arXiv:2609.05530v1, §9): for every positive integer k there are k integer orthogonality factors of order three whose 9^k indexed products of entry squares are distinct. A quaternion family gives an explicit search bound. More generally, given any finite set of distinct positive real weights, a bounded integer orthogonality factor of any order n ≥ 3 extends the weights without collisions. Order two is impossible. In order three, Mehat's tensor reindexing yields proper Euler magic matrices of order 3^k for every k ≥ 2, answering Problem 9.1.",
-  "summary": "The pinned Lean declaration proves all-length existence and injectivity in order three. Written proofs establish the quaternion parameter bound, the proper Euler magic consequence, the height bound in all orders n ≥ 3 and the order-two obstruction. Exact checks cover four quaternion prefixes and one list of orders (4, 5, 6).",
+  "abstract": "Theorems 1 and 2 of the paper by Soufiane Momtaz (6 October 2026, p. 2, doi:10.5281/zenodo.23174020) answer Mehat’s Problems 9.2 and 9.1 (arXiv:2609.05530v1, §9, p. 14) affirmatively for k ≥ 1 and k ≥ 2, respectively. The paper credits Anthropic’s Claude Opus 5.5 with proposing the private-prime construction and the Kronecker extension (p. 6). The 9ᵏ products of entry squares of k order-three orthogonality factors can all be distinct, yielding proper Euler magic matrices of order 3ᵏ for k ≥ 2. Given m ≥ 1 distinct positive real weights p, our note of 20 December 2026 bounds the row length of one added factor A while keeping all 9m weighted squares pAᵢⱼ² positive and distinct. Put h = 9 + 72m². Counting roots in the collision polynomial of Ma and Zhang (v1, Theorem 3) and using the exact row lengths gives bounds of 1 + 3h² on a symmetric grid and 14 + h² on the line R(t,1,2,3) from Mehat’s December uniform package (11 December 2026, NOTE.md, lines 7–17). We recall the explicit sequence, the known Euler consequence and the extension to other orders from Ma and Zhang (v1, 28 November 2026, Theorem 1, Corollary 2 and Theorem 3, doi:10.5281/zenodo.24637127).",
+  "summary": "Theorems 1 and 2 in the 6 October 2026 paper by Soufiane Momtaz settle Mehat’s Problems 9.2 and 9.1. The paper credits Claude Opus 5.5 with proposing the private-prime construction and the Kronecker extension. The two refinements in our note of 20 December 2026 reduce the order-three row-length bound from order m⁶ to m⁴ for m distinct positive real weights by counting roots in the collision polynomial of Ma and Zhang (v1, Theorem 3) and using the exact row lengths. The smaller bound uses the line R(t,1,2,3) from Mehat’s December uniform package. From Ma and Zhang (v1, Theorem 1, Corollary 2 and Theorem 3) we recall a sequence with 2 ≤ tᵢ ≤ 2 + 288·81^(i−1) at each step i ≥ 1, the known Euler consequence and the extension to orders n ≥ 3, including mixed lists. Order one works and order two fails. Corollary 5 of the AI-assisted Householder paper by Mehat also covers the Euler orders. Lean proves the all-length existence and injectivity assertion. The height bounds have written proofs. Finite checks cover four prefixes of each order-three construction and orders (4, 5, 6).",
   "license": "cc-by-4.0",
   "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Arith/Mehat/OrthogonalityProducts.lean"
 }
