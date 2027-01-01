@@ -5,13 +5,15 @@
 Theorems 1 and 2 of the paper by Soufiane Momtaz (6 October 2026, p. 2, doi:10.5281/zenodo.23174020) answer Mehat’s Problems 9.2 and 9.1 (arXiv:2609.05530v1, §9, p. 14) affirmatively for k ≥ 1 and k ≥ 2, respectively. The paper credits Anthropic’s Claude Opus 5.5 with proposing the private-prime construction and the Kronecker extension (p. 6). The 9ᵏ products of entry squares of k order-three orthogonality factors can all be distinct, yielding proper Euler magic matrices of order 3ᵏ for k ≥ 2. Given m ≥ 1 distinct positive real weights p, our note of 20 December 2026 bounds the row length of one added factor A while keeping all 9m weighted squares pAᵢⱼ² positive and distinct. Put h = 9 + 72m². Counting roots in the collision polynomial of Ma and Zhang (v1, Theorem 3) and using the exact row lengths gives bounds of 1 + 3h² on a symmetric grid and 14 + h² on the line R(t,1,2,3) from Mehat’s December uniform package (11 December 2026, NOTE.md, lines 7–17). We recall the explicit sequence, the known Euler consequence and the extension to other orders from Ma and Zhang (v1, 28 November 2026, Theorem 1, Corollary 2 and Theorem 3, doi:10.5281/zenodo.24637127).
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25822504](https://doi.org/10.5281/zenodo.25822504)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24637126](https://doi.org/10.5281/zenodo.24637126)
 - License: CC-BY-4.0
 - Version: 7
 - Mathesis record: [mehat-2026-problem-92-orthogonality-products](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mehat-2026-problem-92-orthogonality-products?version=7)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Quartic height bounds for Mehat’s Problem 9.2 on distinct products. Mathesis, version 7. https://mathesis-omega-research.apps.chrono-ai.fun/papers/mehat-2026-problem-92-orthogonality-products?version=7
+Haobo Ma, Wenlin Zhang (2026). Quartic height bounds for Mehat’s Problem 9.2 on distinct products. Mathesis, version 7. https://doi.org/10.5281/zenodo.25822504
 
 ## Statement progress
 
